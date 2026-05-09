@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.api
+package edu.cit.salleh.ecoquest.shared.api
 
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory

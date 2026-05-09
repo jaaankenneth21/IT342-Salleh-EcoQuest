@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.ui
+package edu.cit.salleh.ecoquest.dashboard
 
 import android.content.Intent
 import android.os.Bundle
@@ -6,6 +6,7 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import edu.cit.salleh.ecoquest.R
+import edu.cit.salleh.ecoquest.auth.LoginActivity
 
 class DashboardActivity : AppCompatActivity() {
 

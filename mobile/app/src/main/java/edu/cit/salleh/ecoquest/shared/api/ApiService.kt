@@ -1,8 +1,8 @@
-package edu.cit.salleh.ecoquest.api
+package edu.cit.salleh.ecoquest.shared.api
 
-import edu.cit.salleh.ecoquest.model.AuthResponse
-import edu.cit.salleh.ecoquest.model.LoginRequest
-import edu.cit.salleh.ecoquest.model.RegisterRequest
+import edu.cit.salleh.ecoquest.auth.AuthResponse
+import edu.cit.salleh.ecoquest.auth.LoginRequest
+import edu.cit.salleh.ecoquest.auth.RegisterRequest
 import retrofit2.Response
 import retrofit2.http.Body
 import retrofit2.http.POST

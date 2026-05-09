@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.ui
+package edu.cit.salleh.ecoquest.auth
 
 import android.content.Intent
 import android.os.Bundle
@@ -11,8 +11,8 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import edu.cit.salleh.ecoquest.R
-import edu.cit.salleh.ecoquest.api.RetrofitClient
-import edu.cit.salleh.ecoquest.model.RegisterRequest
+import edu.cit.salleh.ecoquest.shared.api.RetrofitClient
+import edu.cit.salleh.ecoquest.auth.RegisterRequest
 import kotlinx.coroutines.launch
 
 class RegisterActivity : AppCompatActivity() {

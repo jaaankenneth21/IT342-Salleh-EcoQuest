@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.model
+package edu.cit.salleh.ecoquest.auth
 
 data class RegisterRequest(
     val name: String,

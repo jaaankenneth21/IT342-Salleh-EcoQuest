@@ -3,8 +3,8 @@ package edu.cit.salleh.ecoquest
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import edu.cit.salleh.ecoquest.ui.DashboardActivity
-import edu.cit.salleh.ecoquest.ui.LoginActivity
+import edu.cit.salleh.ecoquest.dashboard.DashboardActivity
+import edu.cit.salleh.ecoquest.auth.LoginActivity
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
