@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider } from './context/AuthContext';
-import ProtectedRoute from './components/ProtectedRoute';
-import Register from './pages/Register';
-import Login from './pages/Login';
-import Dashboard from './pages/Dashboard';
-import Profile from './pages/Profile';
-import Quests from './pages/Quests';
+import { AuthProvider } from './features/auth/AuthContext';
+import ProtectedRoute from './shared/components/ProtectedRoute';
+import Register from './features/auth/Register';
+import Login from './features/auth/Login';
+import Dashboard from './features/dashboard/Dashboard';
+import Profile from './profile/Profile';
+import Quests from './features/quests/Quests';
 
 function App() {
   return (
