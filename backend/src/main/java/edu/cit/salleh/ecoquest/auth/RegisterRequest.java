@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.dto;
+package edu.cit.salleh.ecoquest.auth;
 
 import lombok.Data;
 

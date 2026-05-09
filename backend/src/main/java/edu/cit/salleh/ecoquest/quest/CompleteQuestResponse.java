@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.dto;
+package edu.cit.salleh.ecoquest.quest;
 
 public class CompleteQuestResponse {
     private Long questId;

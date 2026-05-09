@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.security;
+package edu.cit.salleh.ecoquest.shared.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

@@ -1,6 +1,5 @@
-package edu.cit.salleh.ecoquest.controller;
+package edu.cit.salleh.ecoquest.quest;
 
-import edu.cit.salleh.ecoquest.service.QuestService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.CrossOrigin;

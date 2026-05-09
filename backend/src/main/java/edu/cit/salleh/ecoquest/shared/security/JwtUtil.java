@@ -1,4 +1,4 @@
-package edu.cit.salleh.ecoquest.security;
+package edu.cit.salleh.ecoquest.shared.security;
 
 import io.jsonwebtoken.*;
 import io.jsonwebtoken.security.Keys;

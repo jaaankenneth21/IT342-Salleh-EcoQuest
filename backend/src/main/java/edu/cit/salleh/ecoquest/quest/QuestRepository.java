@@ -1,6 +1,5 @@
-package edu.cit.salleh.ecoquest.repository;
+package edu.cit.salleh.ecoquest.quest;
 
-import edu.cit.salleh.ecoquest.entity.Quest;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface QuestRepository extends JpaRepository<Quest, Long> {

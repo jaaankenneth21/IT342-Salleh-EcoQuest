@@ -1,13 +1,7 @@
-package edu.cit.salleh.ecoquest.service;
+package edu.cit.salleh.ecoquest.quest;
 
-import edu.cit.salleh.ecoquest.dto.CompleteQuestResponse;
-import edu.cit.salleh.ecoquest.dto.QuestResponse;
-import edu.cit.salleh.ecoquest.entity.Quest;
-import edu.cit.salleh.ecoquest.entity.QuestCompletion;
-import edu.cit.salleh.ecoquest.entity.User;
-import edu.cit.salleh.ecoquest.repository.QuestCompletionRepository;
-import edu.cit.salleh.ecoquest.repository.QuestRepository;
-import edu.cit.salleh.ecoquest.repository.UserRepository;
+import edu.cit.salleh.ecoquest.user.User;
+import edu.cit.salleh.ecoquest.auth.UserRepository;
 import org.springframework.stereotype.Service;
 import java.util.List;
 import java.util.stream.Collectors;

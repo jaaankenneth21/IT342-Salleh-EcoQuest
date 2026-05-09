@@ -1,9 +1,7 @@
-package edu.cit.salleh.ecoquest.service;
+package edu.cit.salleh.ecoquest.auth;
 
-import edu.cit.salleh.ecoquest.dto.*;
-import edu.cit.salleh.ecoquest.entity.User;
-import edu.cit.salleh.ecoquest.repository.UserRepository;
-import edu.cit.salleh.ecoquest.security.JwtUtil;
+import edu.cit.salleh.ecoquest.user.User;
+import edu.cit.salleh.ecoquest.shared.security.JwtUtil;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.*;
 import org.springframework.security.crypto.password.PasswordEncoder;

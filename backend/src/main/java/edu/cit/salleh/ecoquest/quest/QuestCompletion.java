@@ -1,5 +1,6 @@
-package edu.cit.salleh.ecoquest.entity;
+package edu.cit.salleh.ecoquest.quest;
 
+import edu.cit.salleh.ecoquest.user.User;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
 

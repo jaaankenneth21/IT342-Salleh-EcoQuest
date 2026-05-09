@@ -1,6 +1,6 @@
-package edu.cit.salleh.ecoquest.repository;
+package edu.cit.salleh.ecoquest.auth;
 
-import edu.cit.salleh.ecoquest.entity.User;
+import edu.cit.salleh.ecoquest.user.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 

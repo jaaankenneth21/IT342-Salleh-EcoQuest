@@ -1,7 +1,5 @@
-package edu.cit.salleh.ecoquest.controller;
+package edu.cit.salleh.ecoquest.auth;
 
-import edu.cit.salleh.ecoquest.dto.*;
-import edu.cit.salleh.ecoquest.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

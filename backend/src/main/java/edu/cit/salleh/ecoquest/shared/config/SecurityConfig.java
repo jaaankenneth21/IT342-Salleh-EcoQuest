@@ -1,7 +1,7 @@
-package edu.cit.salleh.ecoquest.config;
+package edu.cit.salleh.ecoquest.shared.config;
 
-import edu.cit.salleh.ecoquest.security.JwtAuthFilter;
-import edu.cit.salleh.ecoquest.security.JwtUtil;
+import edu.cit.salleh.ecoquest.shared.security.JwtAuthFilter;
+import edu.cit.salleh.ecoquest.shared.security.JwtUtil;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.authentication.AuthenticationManager;
